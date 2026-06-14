@@ -1,0 +1,10 @@
+192.168.1.10 - - [14/Jun/2026:20:55:01 +0530] "GET / HTTP/1.1" 200 1245
+192.168.1.11 - - [14/Jun/2026:20:55:04 +0530] "POST /login HTTP/1.1" 401 321 failed login for user admin
+192.168.1.12 - - [14/Jun/2026:20:55:06 +0530] "GET /products HTTP/1.1" 200 2310
+192.168.1.10 - - [14/Jun/2026:20:55:08 +0530] "GET /products HTTP/1.1" 200 2310
+10.0.0.8 - - [14/Jun/2026:20:55:10 +0530] "GET /api/orders HTTP/1.1" 500 98
+2026-06-14 20:55:12 ERROR database connection timeout from 10.0.0.8
+2026-06-14 20:55:18 INFO successful login for user ananya from 192.168.1.13
+203.0.113.5 - - [14/Jun/2026:20:55:20 +0530] "GET /admin HTTP/1.1" 403 220 invalid authentication token
+192.168.1.10 - - [14/Jun/2026:20:55:22 +0530] "GET /assets/app.css HTTP/1.1" 200 612
+2026-06-14 20:55:30 CRITICAL disk full on server api-01

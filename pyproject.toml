@@ -1,0 +1,13 @@
+[project]
+name = "log-insight"
+version = "0.1.0"
+description = "CLI tool for extracting useful insights from large system and server logs."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+log-insight = "log_insight.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
